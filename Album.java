@@ -1,10 +1,10 @@
 
 public class Album {
 
-    String titulo;
-    String artista;
-    String genero ;
-    int ano ;
+    String titulo = "x";
+    String artista = "x";
+    String genero = "x";
+    double ano = 0;
 
 
 
@@ -21,9 +21,9 @@ public class Album {
     public void mostrar (){
         System.out.println("---------------------");
         System.out.println("Nombre  :" + this.titulo);
-        System.out.println("Genero : " + this.artista);
-        System.out.println("Años  : "+ this.genero);
-        System.out.println("Duracion :" + this.ano);
+        System.out.println("Artista: " + this.artista);
+        System.out.println("Generp : "+ this.genero);
+        System.out.println("Año :" + this.ano);
         System.out.println("---------------------");
 
 
