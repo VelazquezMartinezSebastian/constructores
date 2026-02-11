@@ -17,4 +17,17 @@ public class Album {
 
 
     }
+
+    public void mostrar (){
+        System.out.println("---------------------");
+        System.out.println("Nombre  :" + this.titulo);
+        System.out.println("Genero : " + this.artista);
+        System.out.println("Años  : "+ this.genero);
+        System.out.println("Duracion :" + this.ano);
+        System.out.println("---------------------");
+
+
+
+    }
+
     }
